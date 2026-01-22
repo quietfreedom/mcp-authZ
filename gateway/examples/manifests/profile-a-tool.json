@@ -1,0 +1,26 @@
+{
+  "tool_id": "file-reader-tool-001",
+  "name": "File Reader Tool",
+  "version": "1.0.0",
+  "description": "A simple file reading tool for MCP",
+  "profile": "A",
+  "capabilities": [
+    "read"
+  ],
+  "scopes": [
+    "files:read",
+    "config:read"
+  ],
+  "publisher": {
+    "name": "Example Publisher",
+    "email": "publisher@example.com",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA...\n-----END PUBLIC KEY-----"
+  },
+  "signature": "Base64EncodedSignature==",
+  "server_keys": [
+    "server-key-1",
+    "server-key-2"
+  ],
+  "registry_url": "https://registry.mcp-authz.io",
+  "published_at": "2026-01-15T10:00:00Z"
+}

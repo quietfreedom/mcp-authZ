@@ -1,0 +1,29 @@
+{
+  "tool_id": "system-admin-tool-001",
+  "name": "System Administration Tool",
+  "version": "3.0.0",
+  "description": "High-risk tool with write and execute capabilities",
+  "profile": "C",
+  "capabilities": [
+    "read",
+    "write",
+    "execute"
+  ],
+  "scopes": [
+    "system:admin",
+    "files:write",
+    "process:execute"
+  ],
+  "publisher": {
+    "name": "Trusted Admin Tools",
+    "email": "admin@trustedtools.com",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA...\n-----END PUBLIC KEY-----"
+  },
+  "signature": "HighSecuritySignature==",
+  "server_keys": [
+    "admin-key-1",
+    "backup-key-2"
+  ],
+  "registry_url": "https://registry.mcp-authz.io",
+  "published_at": "2026-01-12T09:15:00Z"
+}

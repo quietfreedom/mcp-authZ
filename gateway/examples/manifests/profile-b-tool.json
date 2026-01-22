@@ -1,0 +1,25 @@
+{
+  "tool_id": "database-connector-001",
+  "name": "PostgreSQL Database Connector",
+  "version": "2.1.0",
+  "description": "Private database read tool with high privacy requirements",
+  "profile": "B",
+  "capabilities": [
+    "read"
+  ],
+  "scopes": [
+    "database:read",
+    "user:read"
+  ],
+  "publisher": {
+    "name": "SecureDB Inc",
+    "email": "security@securedb.com",
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA...\n-----END PUBLIC KEY-----"
+  },
+  "signature": "AnotherBase64Signature==",
+  "server_keys": [
+    "db-server-key-1"
+  ],
+  "registry_url": "https://registry.mcp-authz.io",
+  "published_at": "2026-01-10T14:30:00Z"
+}
