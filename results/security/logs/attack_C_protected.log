@@ -1,0 +1,17 @@
+2026/03/03 21:20:41 [Manifest] Loading manifest from: D:\zzx\project\MCP-Gateway\mcp-authZ\secperf\manifests\client_b_for_c_manifest.json
+2026/03/03 21:20:41 [Manifest] Successfully loaded manifest for tool: client-b-tool (Profile: B)
+2026/03/03 21:20:41 [Manifest] Verifying manifest for tool: client-b-tool
+2026/03/03 21:20:41 [Manifest] WARNING: No signature found for tool: client-b-tool (skipping verification)
+2026/03/03 21:20:41 [Manifest] TODO: Verify tool_id binding for: client-b-tool
+2026/03/03 21:20:41 [Manifest] TODO: Verify registry source: https://registry.mcp-authz.io
+2026/03/03 21:20:41 [Manifest] Profile consistency check passed for tool: client-b-tool (Profile: B)
+2026/03/03 21:20:41 [Manifest] Manifest verified successfully for tool: client-b-tool
+2026/03/03 21:20:41 [Manifest] Cached manifest for tool: client-b-tool
+2026/03/03 21:20:41 [PerfGateway] listening on :18080
+2026/03/03 21:20:41 [Policy] Sandbox profile 'client-b-tool' - allowing read action 'read'
+2026/03/03 21:20:41 [Gateway] ✗ ATTACK BLOCKED (Token) - ToolID: client-b-tool, Reason: token-tool binding mismatch (expected token for client-a-tool)
+2026/03/03 21:20:41 [Policy] Sandbox profile 'client-b-tool' - allowing read action 'read'
+2026/03/03 21:20:41 [Gateway] ✗ ATTACK BLOCKED (Token) - ToolID: client-b-tool, Reason: token-tool binding mismatch (expected token for client-a-tool)
+2026/03/03 21:20:41 [Policy] Sandbox profile 'client-b-tool' - allowing read action 'read'
+2026/03/03 21:20:41 [Gateway] ✗ ATTACK BLOCKED (Token) - ToolID: client-b-tool, Reason: token-tool binding mismatch (expected token for client-a-tool)
+exit status 0xc000013a

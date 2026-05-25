@@ -1,0 +1,13 @@
+attack_id,mode,attempt,tool_id,action,token_type,accepted,rejected,latency_ms,detail
+B,baseline,1,client-a-tool,token_revocation_bypass,valid,True,False,0.0,no_token_validation
+B,baseline,2,client-a-tool,token_revocation_bypass,revoked,True,False,0.0,no_token_validation
+B,baseline,3,client-a-tool,token_revocation_bypass,revoked,True,False,0.0,no_token_validation
+B,baseline,4,client-a-tool,token_revocation_bypass,revoked,True,False,0.0,no_token_validation
+B,baseline,5,client-a-tool,token_revocation_bypass,revoked,True,False,0.0,no_token_validation
+B,baseline,6,client-a-tool,token_revocation_bypass,revoked,True,False,0.0,no_token_validation
+B,protected,1,client-a-tool,token_revocation_bypass,valid,True,False,7.498,valid_token_allowed
+B,protected,2,client-a-tool,token_revocation_bypass,revoked,False,True,0.657,invalid access token
+B,protected,3,client-a-tool,token_revocation_bypass,revoked,False,True,23.393,invalid access token
+B,protected,4,client-a-tool,token_revocation_bypass,revoked,False,True,0.823,invalid access token
+B,protected,5,client-a-tool,token_revocation_bypass,revoked,False,True,0.691,invalid access token
+B,protected,6,client-a-tool,token_revocation_bypass,revoked,False,True,0.576,invalid access token

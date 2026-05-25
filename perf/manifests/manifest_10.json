@@ -1,0 +1,33 @@
+{
+  "tool_id": "perf-tool",
+  "name": "perf-tool",
+  "version": "1.0.0",
+  "description": "performance test tool",
+  "profile": "B",
+  "capabilities": [
+    "cap_0",
+    "cap_1",
+    "cap_2",
+    "cap_3",
+    "cap_4",
+    "cap_5",
+    "cap_6",
+    "cap_7",
+    "cap_8",
+    "read"
+  ],
+  "scopes": [
+    "read"
+  ],
+  "publisher": {
+    "name": "perf",
+    "email": "perf@example.com",
+    "public_key": "perf-public-key"
+  },
+  "signature": "",
+  "server_keys": [
+    "perf-server-key"
+  ],
+  "registry_url": "https://registry.mcp-authz.io",
+  "published_at": "2026-02-06T02:21:35Z"
+}

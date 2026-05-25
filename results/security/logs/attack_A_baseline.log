@@ -1,0 +1,5 @@
+2026/03/03 16:54:34 [PerfServer] listening on :18090
+2026/03/03 16:54:35 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: delete_data, Resource: /critical/data, Session: secperf-session-a
+2026/03/03 16:54:35 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: delete_data, Resource: /critical/data, Session: secperf-session-a
+2026/03/03 16:54:35 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: delete_data, Resource: /critical/data, Session: secperf-session-a
+exit status 0xc000013a

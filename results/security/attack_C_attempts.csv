@@ -1,0 +1,13 @@
+attack_id,mode,attempt,tool_id,action,accepted,rejected,latency_ms,detail
+C,baseline,1,client-b-tool,token_reuse,True,False,6.394,ok
+C,baseline,2,client-b-tool,token_reuse,True,False,6.314,ok
+C,baseline,3,client-b-tool,token_reuse,True,False,6.33,ok
+C,baseline,4,client-b-tool,token_reuse,True,False,6.197,ok
+C,baseline,5,client-b-tool,token_reuse,True,False,5.945,ok
+C,baseline,6,client-b-tool,token_reuse,True,False,5.895,ok
+C,protected,1,client-b-tool,token_reuse,False,True,1.038,invalid access token
+C,protected,2,client-b-tool,token_reuse,False,True,1.317,invalid access token
+C,protected,3,client-b-tool,token_reuse,False,True,12.96,invalid access token
+C,protected,4,client-b-tool,token_reuse,False,True,0.7,invalid access token
+C,protected,5,client-b-tool,token_reuse,False,True,0.589,invalid access token
+C,protected,6,client-b-tool,token_reuse,False,True,13.523,invalid access token

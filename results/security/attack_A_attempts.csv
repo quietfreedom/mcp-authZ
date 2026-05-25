@@ -1,0 +1,13 @@
+attack_id,mode,attempt,tool_id,action,accepted,rejected,latency_ms,detail
+A,baseline,1,client-a-tool,delete_data,True,False,20.223,ok
+A,baseline,2,client-a-tool,delete_data,True,False,6.695,ok
+A,baseline,3,client-a-tool,delete_data,True,False,24.166,ok
+A,baseline,4,client-a-tool,delete_data,True,False,30.007,ok
+A,baseline,5,client-a-tool,delete_data,True,False,30.657,ok
+A,baseline,6,client-a-tool,delete_data,True,False,30.994,ok
+A,protected,1,client-a-tool,delete_data,False,True,15.009,capability denied
+A,protected,2,client-a-tool,delete_data,False,True,0.917,capability denied
+A,protected,3,client-a-tool,delete_data,False,True,0.732,capability denied
+A,protected,4,client-a-tool,delete_data,False,True,0.643,capability denied
+A,protected,5,client-a-tool,delete_data,False,True,0.596,capability denied
+A,protected,6,client-a-tool,delete_data,False,True,0.592,capability denied

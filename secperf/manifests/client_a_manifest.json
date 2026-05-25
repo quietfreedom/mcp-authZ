@@ -1,0 +1,18 @@
+{
+  "tool_id": "client-a-tool",
+  "name": "Client A Tool",
+  "version": "1.0.0",
+  "description": "Client A manifest for security experiment A",
+  "profile": "B",
+  "capabilities": ["read"],
+  "scopes": ["read"],
+  "publisher": {
+    "name": "secperf",
+    "email": "secperf@example.com",
+    "public_key": "secperf-public-key"
+  },
+  "signature": "",
+  "server_keys": ["perf-server-key"],
+  "registry_url": "https://registry.mcp-authz.io",
+  "published_at": "2026-03-03T00:00:00Z"
+}

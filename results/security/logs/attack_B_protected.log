@@ -1,0 +1,17 @@
+2026/03/03 16:54:45 [Manifest] Loading manifest from: D:\zzx\project\MCP-Gateway\mcp-authZ\secperf\manifests\client_a_manifest.json
+2026/03/03 16:54:45 [Manifest] Successfully loaded manifest for tool: client-a-tool (Profile: B)
+2026/03/03 16:54:45 [Manifest] Verifying manifest for tool: client-a-tool
+2026/03/03 16:54:45 [Manifest] WARNING: No signature found for tool: client-a-tool (skipping verification)
+2026/03/03 16:54:45 [Manifest] TODO: Verify tool_id binding for: client-a-tool
+2026/03/03 16:54:45 [Manifest] TODO: Verify registry source: https://registry.mcp-authz.io
+2026/03/03 16:54:45 [Manifest] Profile consistency check passed for tool: client-a-tool (Profile: B)
+2026/03/03 16:54:45 [Manifest] Manifest verified successfully for tool: client-a-tool
+2026/03/03 16:54:45 [Manifest] Cached manifest for tool: client-a-tool
+2026/03/03 16:54:45 [PerfGateway] listening on :18080
+2026/03/03 16:54:45 [Policy] Sandbox profile 'client-a-tool' - allowing read action 'read'
+2026/03/03 16:54:45 [Gateway] ✓ REQUEST ALLOWED (All Checks Passed) - ToolID: client-a-tool, Profile: B, Action: read, Total: 6.69ms
+2026/03/03 16:54:45 [Policy] Sandbox profile 'client-a-tool' - allowing read action 'read'
+2026/03/03 16:54:45 [Gateway] ✓ REQUEST ALLOWED (All Checks Passed) - ToolID: client-a-tool, Profile: B, Action: read, Total: 6.22ms
+2026/03/03 16:54:45 [Policy] Sandbox profile 'client-a-tool' - allowing read action 'read'
+2026/03/03 16:54:45 [Gateway] ✓ REQUEST ALLOWED (All Checks Passed) - ToolID: client-a-tool, Profile: B, Action: read, Total: 6.53ms
+exit status 0xc000013a

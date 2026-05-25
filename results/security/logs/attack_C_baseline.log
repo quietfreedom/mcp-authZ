@@ -1,0 +1,5 @@
+2026/03/03 21:20:40 [PerfServer] listening on :18090
+2026/03/03 21:20:41 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-b-tool, Action: read, Resource: /sensitive/data, Session: secperf-session-b
+2026/03/03 21:20:41 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-b-tool, Action: read, Resource: /sensitive/data, Session: secperf-session-b
+2026/03/03 21:20:41 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-b-tool, Action: read, Resource: /sensitive/data, Session: secperf-session-b
+exit status 0xc000013a

@@ -1,0 +1,27 @@
+{
+  "attack": "A",
+  "name": "client_id 主体能力绑定失效攻击",
+  "timestamp": "2026-03-03T13:34:30Z",
+  "assertions": {
+    "baseline_should_be_accepted": true,
+    "protected_should_be_rejected": true
+  },
+  "modes": {
+    "baseline": {
+      "attempts": 6,
+      "accepted": 6,
+      "rejected": 0,
+      "success_rate": 1.0,
+      "reject_rate": 0.0,
+      "mean_latency_ms": 23.79
+    },
+    "protected": {
+      "attempts": 6,
+      "accepted": 0,
+      "rejected": 6,
+      "success_rate": 0.0,
+      "reject_rate": 1.0,
+      "mean_latency_ms": 3.082
+    }
+  }
+}

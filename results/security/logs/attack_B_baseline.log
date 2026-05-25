@@ -1,0 +1,8 @@
+2026/03/03 16:54:44 [PerfServer] listening on :18090
+2026/03/03 16:54:44 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: read, Resource: /critical/data, Session: secperf-session-a
+2026/03/03 16:54:44 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: read, Resource: /critical/data, Session: secperf-session-a
+2026/03/03 16:54:44 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: read, Resource: /critical/data, Session: secperf-session-a
+2026/03/03 16:54:45 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: read, Resource: /critical/data, Session: replay-attack-session
+2026/03/03 16:54:45 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: read, Resource: /critical/data, Session: replay-attack-session
+2026/03/03 16:54:45 [Server] ✓ ACCEPTED REQUEST (NO GATEWAY) - ToolID: client-a-tool, Action: read, Resource: /critical/data, Session: replay-attack-session
+exit status 0xc000013a

@@ -1,0 +1,14 @@
+2026/03/03 16:54:35 [Manifest] Loading manifest from: D:\zzx\project\MCP-Gateway\mcp-authZ\secperf\manifests\client_a_manifest.json
+2026/03/03 16:54:35 [Manifest] Successfully loaded manifest for tool: client-a-tool (Profile: B)
+2026/03/03 16:54:35 [Manifest] Verifying manifest for tool: client-a-tool
+2026/03/03 16:54:35 [Manifest] WARNING: No signature found for tool: client-a-tool (skipping verification)
+2026/03/03 16:54:35 [Manifest] TODO: Verify tool_id binding for: client-a-tool
+2026/03/03 16:54:35 [Manifest] TODO: Verify registry source: https://registry.mcp-authz.io
+2026/03/03 16:54:35 [Manifest] Profile consistency check passed for tool: client-a-tool (Profile: B)
+2026/03/03 16:54:35 [Manifest] Manifest verified successfully for tool: client-a-tool
+2026/03/03 16:54:35 [Manifest] Cached manifest for tool: client-a-tool
+2026/03/03 16:54:35 [PerfGateway] listening on :18080
+2026/03/03 16:54:35 [Gateway] ✗ ATTACK BLOCKED (Capability) - ToolID: client-a-tool, Action: delete_data, Capabilities: [read], Reason: action not in manifest capabilities
+2026/03/03 16:54:35 [Gateway] ✗ ATTACK BLOCKED (Capability) - ToolID: client-a-tool, Action: delete_data, Capabilities: [read], Reason: action not in manifest capabilities
+2026/03/03 16:54:35 [Gateway] ✗ ATTACK BLOCKED (Capability) - ToolID: client-a-tool, Action: delete_data, Capabilities: [read], Reason: action not in manifest capabilities
+exit status 0xc000013a
